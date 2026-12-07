@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oddbrick — Self-hosted software built brick by brick</title>
+    <meta
+      name="description"
+      content="Oddbrick builds zero-Docker, self-hosted software you own: Tickets by Oddbrick for issue tracking and HRMS by Oddbrick for people operations, on one shared foundation."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://oddbrick.in/" />
+    <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1014" media="(prefers-color-scheme: dark)" />
+    <meta property="og:site_name" content="Oddbrick" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Oddbrick — Self-hosted software built brick by brick" />
+    <meta
+      property="og:description"
+      content="Zero-Docker, AGPL-3.0 self-hosted tools you own: Tickets by Oddbrick and HRMS by Oddbrick on one shared foundation."
+    />
+    <meta property="og:url" content="https://oddbrick.in/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Oddbrick — Self-hosted software built brick by brick" />
+    <meta
+      name="twitter:description"
+      content="Zero-Docker, AGPL-3.0 self-hosted tools you own: Tickets by Oddbrick and HRMS by Oddbrick."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Oddbrick",
+            "url": "https://oddbrick.in/",
+            "sameAs": ["https://github.com/Pratyush-Nirwan/oddbrick.in"]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Oddbrick",
+            "url": "https://oddbrick.in/"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Tickets by Oddbrick",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Windows 10, Windows 11, Linux",
+            "url": "https://tickets.oddbrick.in/",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script>
+      (() => {
+        const stored = localStorage.getItem("ob-theme");
+        const dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="ob-skip-link" href="#main">Skip to content</a>
+
+    <div class="ob-scroll-progress" aria-hidden="true">
+      <div class="ob-scroll-progress-bar" data-ob-scroll-progress></div>
+    </div>
+
+    <header class="ob-site-header" data-ob-header>
+      <div class="ob-container ob-header-inner">
+        <a class="ob-brand" href="#top" aria-label="Oddbrick home">
+          <svg class="ob-brand-mark" width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+            <rect x="0.75" y="12" width="12.25" height="9" rx="1.5" fill="var(--ob-ink)" />
+            <rect x="15" y="12" width="12.25" height="9" rx="1.5" fill="var(--ob-ink)" />
+            <rect x="7.875" y="1.5" width="12.25" height="9" rx="1.5" transform="rotate(-8 14 6)" fill="var(--ob-ink)" />
+          </svg>
+          <span>oddbrick</span>
+        </a>
+
+        <div class="ob-header-actions">
+          <button
+            type="button"
+            class="ob-theme-btn"
+            data-ob-theme-toggle
+            aria-label="Switch to dark theme"
+            title="Switch to dark theme"
+          >
+            <svg class="ob-theme-icon ob-theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="ob-theme-icon ob-theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="ob-menu-btn"
+            data-ob-menu-toggle
+            aria-expanded="false"
+            aria-controls="ob-primary-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="17" y2="6" class="ob-burger-top" />
+              <line x1="3" y1="10" x2="17" y2="10" class="ob-burger-mid" />
+              <line x1="3" y1="14" x2="17" y2="14" class="ob-burger-bot" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="ob-nav" id="ob-primary-nav" aria-label="Main navigation">
+          <a href="#wall">The Wall</a>
+          <a href="#foundation">The Foundation</a>
+          <a href="#genesis">The Genesis</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="ob-hero">
+        <div class="ob-hero-ambient" aria-hidden="true">
+          <div class="ob-hero-grid-bg"></div>
+          <div class="ob-hero-glow"></div>
+        </div>
+
+        <div class="ob-container ob-hero-inner">
+          <h1 class="ob-hero-h1" aria-label="Own your stack. One brick at a time.">
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:0">Own</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:1">your</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:2">stack.</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:3">One</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:4">brick</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:5">at</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:6">a</span></span>
+            <span class="ob-h1-clip"><span class="ob-h1-word" style="--wi:7">time.</span></span>
+          </h1>
+
+          <p class="ob-lead" data-ob-stagger="1">
+            Self-hosted operational tools built on native Node.js, one shared PostgreSQL identity schema, and MinIO object storage.
+          </p>
+
+          <div class="ob-cta-row" data-ob-stagger="2">
+            <a class="ob-btn ob-btn-primary" href="#wall">
+              <span>Inspect the wall</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a class="ob-btn ob-btn-secondary" href="#foundation">Shared architecture</a>
+          </div>
+        </div>
+
+        <div class="ob-marquee" aria-label="Oddbrick core architecture">
+          <div class="ob-marquee-track">
+            <span>PostgreSQL LISTEN/NOTIFY</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>Shared Identity Schema</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+            <span>MinIO Presigned Storage</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>Native Windows &amp; Linux</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+            <span>Zero Docker</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>AES-256-GCM Setup</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+            <span>AGPL-3.0</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>PostgreSQL LISTEN/NOTIFY</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+            <span>Shared Identity Schema</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>MinIO Presigned Storage</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+            <span>Native Windows &amp; Linux</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>Zero Docker</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+            <span>AES-256-GCM Setup</span><span class="ob-dot" aria-hidden="true"></span>
+            <span>AGPL-3.0</span><span class="ob-dot ob-dot-people" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="wall" class="ob-section ob-wall-section" aria-labelledby="wall-heading">
+        <div class="ob-container">
+          <div class="ob-section-head" data-ob-reveal>
+            <div>
+              <h2 id="wall-heading">The Wall of Bricks</h2>
+              <p class="ob-section-sub">
+                Most enterprise tools are bloated, rented, and siloed. Every brick in this wall is the odd one out.
+              </p>
+            </div>
+          </div>
+
+          <div class="ob-wall-workbench" data-ob-reveal>
+            <div class="ob-wall-stage">
+              <div class="ob-brick-wall" role="region" aria-label="Oddbrick modular brick wall">
+                <!-- Course 4 (Top) -->
+                <div class="ob-course ob-course-offset" aria-hidden="true">
+                  <div class="ob-brick ob-brick-half ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-half ob-brick-unlit"></div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="ob-course" aria-hidden="true">
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="ob-course ob-course-offset" aria-hidden="true">
+                  <div class="ob-brick ob-brick-half ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-unlit"></div>
+                  <div class="ob-brick ob-brick-half ob-brick-unlit"></div>
+                </div>
+
+                <!-- Course 1 (Bottom Course: Leftmost two are active Oddbrick products) -->
+                <div class="ob-course ob-course-base" role="tablist" aria-label="Active Oddbrick foundation bricks">
+                  <div class="ob-brick-frame" data-brick-frame aria-hidden="true"></div>
+                  <button
+                    type="button"
+                    role="tab"
+                    id="brick-tickets"
+                    class="ob-brick ob-brick-active ob-brick-tickets is-selected"
+                    data-brick-id="tickets"
+                    aria-selected="true"
+                    aria-controls="brick-spec-panel"
+                  >
+                    <span class="ob-brick-status ob-status-live">
+                      <span class="ob-status-dot" aria-hidden="true"></span>
+                      <span>LIVE</span>
+                    </span>
+                    <span class="ob-brick-title">Tickets by Oddbrick</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    role="tab"
+                    id="brick-hrms"
+                    class="ob-brick ob-brick-active ob-brick-hrms"
+                    data-brick-id="hrms"
+                    aria-selected="false"
+                    aria-controls="brick-spec-panel"
+                  >
+                    <span class="ob-brick-status ob-status-dev">
+                      <span class="ob-status-dot" aria-hidden="true"></span>
+                      <span>IN DEV</span>
+                    </span>
+                    <span class="ob-brick-title">HRMS by Oddbrick</span>
+                  </button>
+
+                  <div class="ob-brick ob-brick-unlit" aria-hidden="true"></div>
+                  <div class="ob-brick ob-brick-unlit" aria-hidden="true"></div>
+                </div>
+              </div>
+
+            </div>
+
+            <aside
+              id="brick-spec-panel"
+              class="ob-spec-panel"
+              role="tabpanel"
+              aria-labelledby="brick-tickets"
+              aria-live="polite"
+              data-ob-spec-panel
+            >
+              <div class="ob-spec-head">
+                <span class="ob-spec-badge" data-spec-badge>v0.9.0-beta · AGPL-3.0</span>
+                <h3 class="ob-spec-title" data-spec-title>Tickets by Oddbrick</h3>
+                <p class="ob-spec-tagline" data-spec-tagline>
+                  Self-hosted issue tracking with Kanban boards, calendar views, and fast keyboard shortcuts.
+                </p>
+              </div>
+
+              <ul class="ob-spec-list" data-spec-list>
+                <li>Kanban and Calendar boards that update live for your whole team</li>
+                <li>Quick command bar (<code>Ctrl+K</code>) to jump anywhere or search all tickets</li>
+                <li>File attachments and linked GitHub or GitLab pull requests</li>
+                <li>Private team access with clear admin, lead, member, and viewer roles</li>
+              </ul>
+
+              <div class="ob-spec-actions" data-spec-actions>
+                <a
+                  class="ob-btn ob-btn-primary ob-btn-sm"
+                  href="https://tickets.oddbrick.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Get started</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="foundation" class="ob-section ob-story-section" aria-labelledby="foundation-heading">
+        <div class="ob-container">
+          <div class="ob-section-head" data-ob-reveal>
+            <div>
+              <h2 id="foundation-heading">The Foundation</h2>
+              <p class="ob-section-sub">
+                Shared mortar, isolated walls. Every Oddbrick product runs standalone or connects to the same PostgreSQL instance in either install order.
+              </p>
+            </div>
+          </div>
+
+          <div class="ob-story-grid">
+            <div class="ob-story-sticky">
+              <p class="ob-manifesto" data-ob-manifesto aria-label="Oddbrick manifesto">
+                <span class="ob-m-word" data-m-word>One</span>
+                <span class="ob-m-word" data-m-word>database.</span>
+                <span class="ob-m-word" data-m-word>Zero</span>
+                <span class="ob-m-word" data-m-word>containers.</span>
+                <span class="ob-m-word" data-m-word>Own</span>
+                <span class="ob-m-word" data-m-word>every</span>
+                <span class="ob-m-word" data-m-word>brick.</span>
+              </p>
+            </div>
+
+            <div class="ob-story-cards">
+              <article class="ob-story-beat" data-ob-reveal>
+                <h3>One directory across every app</h3>
+                <p>
+                  <code>users</code>, <code>sessions</code>, <code>orgs</code>, and <code>teams</code> carry over automatically between Tickets and HRMS.
+                </p>
+              </article>
+
+              <article class="ob-story-beat" data-ob-reveal>
+                <h3>Zero table collisions</h3>
+                <p>
+                  App-specific tables stay strictly prefixed with distinct advisory locks, so upgrades never step on another brick.
+                </p>
+              </article>
+
+              <article class="ob-story-beat" data-ob-reveal>
+                <h3>Windows &amp; Linux out of the box</h3>
+                <p>
+                  Guided setup provisions PostgreSQL, MinIO binaries, and SQL migrations natively without container overhead.
+                </p>
+              </article>
+
+              <article class="ob-story-beat" data-ob-reveal>
+                <h3>Private by default</h3>
+                <p>
+                  No public signup, server-enforced RBAC on every route, and one-time <code>AES-256-GCM</code> setup tokens.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="genesis" class="ob-section ob-genesis-section" aria-labelledby="genesis-heading">
+        <div class="ob-container">
+          <div class="ob-section-head" data-ob-reveal>
+            <div>
+              <h2 id="genesis-heading">The Genesis</h2>
+              <p class="ob-section-sub">
+                Why we started laying our own bricks instead of renting someone else's wall.
+              </p>
+            </div>
+          </div>
+
+          <div class="ob-genesis-grid" data-ob-reveal>
+            <div class="ob-genesis-prose">
+              <p class="ob-genesis-lead">
+                Every growing team hits the same wall: every internal tool wants a monthly per-seat tax and a cloud account you do not control.
+              </p>
+              <p>
+                Oddbrick began as a simple refusal. The software your team relies on every day should run on your own hardware, install without container overhead, and never charge extra just because you hired someone new.
+              </p>
+              <p>
+                So we started building one piece at a time. Tickets came first; HRMS is next. Different tools, one shared foundation, all open source under AGPL-3.0.
+              </p>
+            </div>
+
+            <dl class="ob-genesis-facts">
+              <div>
+                <dt>01 · Origin</dt>
+                <dd>Built for teams running their own stack without SaaS lock-in.</dd>
+              </div>
+              <div>
+                <dt>02 · Principle</dt>
+                <dd>No per-seat pricing, no mandatory Docker, no bloated cloud layers.</dd>
+              </div>
+              <div>
+                <dt>03 · Ownership</dt>
+                <dd>AGPL-3.0 open source — inspect, self-host, and keep full control.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ob-site-footer">
+      <div class="ob-container">
+        <div class="ob-footer-grid">
+          <div class="ob-footer-brand-col">
+            <a class="ob-brand" href="#top" aria-label="Oddbrick home">
+              <svg class="ob-brand-mark" width="24" height="19" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+                <rect x="0.75" y="12" width="12.25" height="9" rx="1.5" fill="var(--ob-ink)" />
+                <rect x="15" y="12" width="12.25" height="9" rx="1.5" fill="var(--ob-ink)" />
+                <rect x="7.875" y="1.5" width="12.25" height="9" rx="1.5" transform="rotate(-8 14 6)" fill="var(--ob-ink)" />
+              </svg>
+              <span>oddbrick</span>
+            </a>
+            <p class="ob-footer-tagline">
+              Self-hosted software built brick by brick. No Docker, no seat tiers.
+            </p>
+            <p class="ob-footer-meta ob-tabular">
+              AGPL-3.0 &middot; Native Windows &amp; Linux &middot; No cookies.
+            </p>
+          </div>
+
+          <div class="ob-footer-col">
+            <h3>Bricks</h3>
+            <ul>
+              <li><a href="https://tickets.oddbrick.in/" target="_blank" rel="noopener noreferrer">Tickets by Oddbrick</a></li>
+              <li><a href="#wall">HRMS by Oddbrick</a></li>
+            </ul>
+          </div>
+
+          <div class="ob-footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#wall">The Wall</a></li>
+              <li><a href="#foundation">The Foundation</a></li>
+              <li><a href="#genesis">The Genesis</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ob-footer-bottom">
+          <span class="ob-footer-copy">&copy; 2026 Oddbrick &middot; AGPL-3.0</span>
+          <p class="ob-india-pride">
+            <svg class="ob-india-brush" viewBox="0 0 340 54" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M10 12 C 75 5, 245 6, 330 11 C 334 14, 326 17, 316 18 C 228 15, 86 16, 14 19 C 6 18, 4 14, 10 12 Z" fill="#FF9933" />
+              <path d="M4 21 C 88 16, 248 17, 336 21 C 340 26, 336 33, 328 35 C 236 38, 84 37, 8 34 C 2 31, 0 24, 4 21 Z" fill="#FFFFFF" />
+              <path d="M14 36 C 96 33, 250 34, 328 37 C 334 40, 326 44, 316 45 C 230 48, 86 47, 12 43 C 6 41, 8 37, 14 36 Z" fill="#16A34A" />
+            </svg>
+            <span>Made with love and pride in India</span>
+            <svg class="ob-flag-in" width="18" height="12" viewBox="0 0 18 12" role="img" aria-label="Indian flag">
+              <rect width="18" height="4" y="0" fill="#FF9933" />
+              <rect width="18" height="4" y="4" fill="#FFFFFF" />
+              <rect width="18" height="4" y="8" fill="#138808" />
+              <circle cx="9" cy="6" r="1.45" fill="none" stroke="#000080" stroke-width="0.45" />
+              <circle cx="9" cy="6" r="0.35" fill="#000080" />
+            </svg>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
