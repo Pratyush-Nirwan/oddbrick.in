@@ -1,0 +1,21 @@
+{
+  "name": "Oddbrick",
+  "short_name": "oddbrick",
+  "description": "Self-hosted, zero-Docker, AGPL-3.0 software built brick by brick.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1014",
+  "theme_color": "#0d1014",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
